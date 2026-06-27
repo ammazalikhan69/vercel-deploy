@@ -1,0 +1,23 @@
+{
+  "name": "Khan Shehroz Khan — Performance Marketing Consultant",
+  "short_name": "KSK",
+  "description": "Data-driven paid advertising that turns ad spend into predictable revenue.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000A26",
+  "theme_color": "#000A26",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
